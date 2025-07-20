@@ -15,6 +15,7 @@ Let me introduce a production-ready, advanced market intelligence platform power
 - **Strategist Agent**: Strategic recommendations and planning
 - **Formatter Agent**: Report generation and export
 
+
 ### 📊 Interactive Dashboard
 - **Plotly Visualizations**: Dynamic, interactive charts
 - **Real-time Updates**: Live data refresh and filtering
